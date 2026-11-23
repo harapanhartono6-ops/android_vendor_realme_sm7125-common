@@ -1275,6 +1275,7 @@ PRODUCT_PACKAGES += \
     dpmapi \
     libqcodec2 \
     qcrilhook \
+    libxxx \
     android.hardware.gnss@2.1-service-qti \
     android.hardware.neuralnetworks@1.3-service-qti-hta \
     android.hardware.neuralnetworks@1.3-service-qti \

@@ -314,3 +314,15 @@ cc_prebuilt_binary {
 }
 
 
+cc_prebuilt_library_shared {
+    name: "libxxx",
+    owner: "realme",
+    compile_multilib: "both",
+    check_elf_files: false,
+    strip: { none: true },
+    allow_undefined_symbols: true,
+    target: {
+        android_arm:   { srcs: ["proprietary/system/lib/libxxx.so"] },
+        android_arm64: { srcs: ["proprietary/system/lib64/libxxx.so"] },
+    },
+}
